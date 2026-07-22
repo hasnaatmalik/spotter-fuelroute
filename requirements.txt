@@ -1,0 +1,13 @@
+# Django 4.2 LTS — latest stable compatible with Python 3.9.
+# Django 5.x requires Python >=3.10; Django 6.x requires Python >=3.12.
+# This machine runs Python 3.9.6; see README for details.
+Django==4.2.30
+djangorestframework==3.16.0
+django-cors-headers==4.7.0
+numpy>=2.0
+scipy>=1.13
+geopy>=2.4
+polyline>=2.0
+requests>=2.31
+pandas>=2.2
+pytest-django>=4.8

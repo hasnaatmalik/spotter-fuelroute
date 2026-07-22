@@ -1,0 +1,25 @@
+/* ── Tokens ── */
+:root {
+  --primary:       #2563eb;
+  --primary-light: #3b82f6;
+  --bg-sidebar:    #0f172a;
+  --bg-card:       #1e293b;
+  --bg-card-hover: #263348;
+  --border:        #334155;
+  --text:          #f1f5f9;
+  --text-muted:    #94a3b8;
+  --text-dim:      #64748b;
+  --success:       #10b981;
+  --danger:        #ef4444;
+  --danger-bg:     rgba(239, 68, 68, 0.1);
+  --radius:        10px;
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}

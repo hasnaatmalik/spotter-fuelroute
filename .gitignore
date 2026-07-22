@@ -1,0 +1,43 @@
+# Agent instructions — never committed
+CLAUDE.md
+
+# Frontend
+UI/node_modules/
+UI/dist/
+UI/.vite/
+
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables
+.env
+
+# Django
+db.sqlite3
+*.sqlite3
+staticfiles/
+mediafiles/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
