@@ -18,7 +18,7 @@ import numpy as np
 import polyline as polyline_lib
 import requests
 from geopy.geocoders import Nominatim
-from geopy.exc import GeocoderTimedOut, GeocoderUnavailable
+from geopy.exc import GeocoderServiceError
 from scipy.spatial import cKDTree
 
 from .models import FuelStation
@@ -73,7 +73,7 @@ def geocode(location: str) -> Tuple[float, float]:
 
     try:
         result = _geolocator.geocode(location, timeout=10, country_codes="us")
-    except (GeocoderTimedOut, GeocoderUnavailable) as exc:
+    except GeocoderServiceError as exc:
         raise ValueError(
             f"Geocoding service timed out or is unavailable for '{location}'. "
             "Please try again shortly."
